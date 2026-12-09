@@ -3,6 +3,8 @@
 ### This is the repository for the preprint:
 Bianca Serio, Lars Dinkelbach, Mylla Marsiglia, Laura Waite, Felix Hoffstaedter, Daniel S. Margulies, Simon B. Eickhoff, & Sofie L. Valk (2026) **Individual differences reveal distinct age and pubertal contributions to the refinement of the functional cortical hierarchy during adolescence**. https://doi.org/10.64898/2026.05.07.723547. 
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024892.svg)](https://doi.org/10.5281/zenodo.25024892)
+
 ## Scripts
 
 **1. MRI processing commands**
